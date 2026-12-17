@@ -149,7 +149,7 @@ const slideshowSlides = [
 const announcements = [
   { text: "FREE WOODEN JEWELRY BOX ON ORDERS +$250", link: "/en-sg/collections/all-jewelry" },
   { text: "NEW IN: HEART DUO SET", link: "https://thefuturerocks.com/products/pink-heart-necklace-set" },
-  { text: "Free Shipping for orders over USD 300", link: "/en-sg/pages/faqs" },
+  { text: "Free Shipping for orders over USD 300", link: "/contactus" },
   { text: "15% OFF FOR ORDERS OVER USD 650", link: "/en-sg/collections/all-jewelry" }
 ];
 
@@ -216,9 +216,7 @@ export default function HomePage() {
                   <a href="https://www.instagram.com/thefuture.rocks/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
                     <i className="fab fa-instagram"></i>
                   </a>
-                  <a href="https://wa.me/85221923826?text=Hello,%20I%20browsed%20the%20website%20of%20THE%20FUTURE%20ROCKS%20and%20would%20like%20to%20know%20more.%20Thank%20you!" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
-                    <i className="fab fa-whatsapp"></i>
-                  </a>
+                  <a href="/contactus" className="inline-flex items-center gap-2 font-medium underline underline-offset-4">Contact us</a>
                   <a href="https://page.line.me/293jugsr" target="_blank" rel="noopener noreferrer" aria-label="Line">
                     <img src="//thefuturerocks.com/cdn/shop/files/line_x30.png?v=1763968842" alt="Line" width="20" height="20" />
                   </a>
@@ -411,8 +409,7 @@ export default function HomePage() {
               <h2>Get in touch</h2>
               <p>Have questions about your order, or a general enquiry?</p>
               <div className="buttons">
-                <a href="/en-sg/pages/contact" className="btn btn--primary">Email</a>
-                <a href="https://wa.me/85221923826?text=Hello,%20I%20browsed%20the%20website%20of%20THE%20FUTURE%20ROCKS%20and%20would%20like%20to%20know%20more.%20Thank%20you!" className="btn btn--primary" target="_blank" rel="noopener noreferrer">Whatsapp</a>
+                <a href="/contactus" className="btn btn--primary">Contact us</a>
               </div>
             </div>
           </div>
@@ -422,9 +419,8 @@ export default function HomePage() {
         <section className="butterfly-mark">
           <div className="container">
             <div className="butterfly-content">
-              <span className="subheading">The Future Rocks is Butterfly Mark certified</span>
-              <img src="https://cdn.shopify.com/s/files/1/0619/6150/2869/files/Butterfly_Mark_logo.svg?v=1749439403" alt="Butterfly Mark" />
-              <p>Independent verification of the highest sustainability standards.</p>
+              <span className="subheading">Explore lab-grown jewelry at DiaGemLab</span>
+              <p>Compare stones, settings, and jewelry styles.</p>
             </div>
           </div>
         </section>

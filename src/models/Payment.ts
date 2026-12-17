@@ -14,9 +14,9 @@ const PaymentSchema = new Schema<IPayment>(
   {
     userId: { type: Schema.Types.ObjectId, ref: "User", required: true },
     plan: { type: String, enum: ["basic", "standard", "premium"], required: true },
-    cardName: { type: String, required: true },
-    cardLast4: { type: String, required: true, maxlength: 4 },
-    expiry: { type: String, required: true },
+    cardName: { type: String, select: false },
+    cardLast4: { type: String, maxlength: 4, select: false },
+    expiry: { type: String, select: false },
     amount: { type: Number, required: true },
   },
   { timestamps: true }

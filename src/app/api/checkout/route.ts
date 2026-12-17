@@ -28,10 +28,10 @@ export async function POST(req: Request) {
     }
 
     const body = await req.json();
-    const { plan, cardName, cardNumber, expiry, amount } = body;
+    const { plan } = body;
 
-    if (!plan || !cardName || !cardNumber || !expiry || !amount) {
-      return NextResponse.json({ error: "All payment and plan details are required." }, { status: 400 });
+    if (typeof plan !== "string" || !plan) {
+      return NextResponse.json({ error: "Choose a valid package" }, { status: 400 });
     }
 
     // Verify it is a valid plan
@@ -52,17 +52,14 @@ export async function POST(req: Request) {
     }
 
     // Capture last 4 digits for test database storage
-    const cleanedCardNumber = cardNumber.replace(/\s+/g, "");
-    const cardLast4 = cleanedCardNumber.slice(-4);
+    
+    
 
     // Save the checkout record
     const payment = await Payment.create({
       userId: user._id,
       plan: plan.toLowerCase(),
-      cardName,
-      cardLast4,
-      expiry,
-      amount: Number(amount),
+      amount: 0
     });
 
     // Update user plan details
@@ -73,11 +70,10 @@ export async function POST(req: Request) {
     return NextResponse.json({
       message: "Checkout successful! Package purchased.",
       payment: {
-        id: payment._id,
-        plan: payment.plan,
-        cardLast4: payment.cardLast4,
-        amount: payment.amount,
-      },
+      id: payment._id,
+      plan: payment.plan,
+      amount: 0
+    },
       user: {
         id: user._id,
         name: user.name,

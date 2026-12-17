@@ -17,7 +17,7 @@ export default function ContactUs() {
   });
   const [submitted, setSubmitted] = useState(false);
   const [config, setConfig] = useState<SiteConfig>({
-    contactEmail: "diagemlab@info.com",
+    contactEmail: "contact@diagemlab.invalid",
     phone: "12345678",
     address: "Diagemlab Co. Limited\n10 Collyer Quay, Ocean Financial Centre\nSingapore 049315",
   });

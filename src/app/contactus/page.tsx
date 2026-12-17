@@ -17,8 +17,8 @@ export default function ContactUs() {
   });
   const [submitted, setSubmitted] = useState(false);
   const [config, setConfig] = useState<SiteConfig>({
-    contactEmail: "concierge@diagemlab.com",
-    phone: "+65 1234 5678",
+    contactEmail: "diagemlab@info.com",
+    phone: "12345678",
     address: "Diagemlab Co. Limited\n10 Collyer Quay, Ocean Financial Centre\nSingapore 049315",
   });
 

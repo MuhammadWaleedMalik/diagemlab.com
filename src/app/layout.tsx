@@ -9,7 +9,9 @@ import CartDrawer from "@/components/layout/CartDrawer";
 import { Toaster } from "react-hot-toast";
 
 export const metadata: Metadata = {
-  title: "Diagemlab | Future-Forward Lab-Grown Diamonds & Jewelry",
+  icons: {"icon":"/diagemlab.ico"},
+
+  title: "diagemlab",
   description:
     "Diagemlab is a premium curated marketplace for modern, conscious luxury jewelry made from sustainable, lab-grown diamonds, gemstones, and recycled metals.",
   keywords: ["lab-grown diamonds", "jewelry marketplace", "sustainable luxury", "rings", "earrings", "necklaces", "conscious fashion"],

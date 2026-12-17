@@ -68,7 +68,7 @@ export default function LoginPage() {
               <div className="relative">
                 <FiMail size={15} className="absolute left-3.5 top-1/2 -translate-y-1/2 text-neutral-400" />
                 <input type="email" required value={form.email} onChange={(e) => setForm({ ...form, email: e.target.value })}
-                  placeholder="your@email.com"
+                  placeholder="Email address"
                   className="w-full pl-10 pr-4 py-3 border border-neutral-300 text-[13px] outline-none focus:border-neutral-900 transition-colors tracking-wide" />
               </div>
             </div>
@@ -95,8 +95,7 @@ export default function LoginPage() {
             )}
 
             <div className="bg-amber-50 border border-amber-200 px-4 py-3 text-[11px] text-amber-700 space-y-1">
-              <div><strong>Admin:</strong> admin@gmail.com / admin@123456</div>
-              <div>(Stored in .env and editable dynamically)</div>
+              <a href="/site-admin/" className="underline">DiaGemLab admin sign-in</a>
             </div>
 
             <button type="submit" disabled={isLoading}

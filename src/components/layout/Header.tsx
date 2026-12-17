@@ -2,7 +2,7 @@
 
 import React, { useState, useEffect } from "react";
 import Link from "next/link";
-import { FaFacebookF, FaInstagram, FaWhatsapp, FaLine } from "react-icons/fa";
+import { FaFacebookF, FaInstagram, FaEnvelope, FaLine } from "react-icons/fa";
 import { FiMenu, FiSearch, FiUser, FiShoppingBag, FiChevronDown, FiHeart, FiX, FiChevronLeft, FiChevronRight, FiLogIn } from "react-icons/fi";
 import { useCart } from "@/context/CartContext";
 import { useWishlist } from "@/context/WishlistContext";
@@ -75,8 +75,8 @@ export default function Header() {
           <a href="https://instagram.com" target="_blank" rel="noreferrer" className="hover:text-amber-400 transition-colors" aria-label="Instagram">
             <FaInstagram size={13} />
           </a>
-          <a href="https://wa.me/6512345678" target="_blank" rel="noreferrer" className="hover:text-amber-400 transition-colors" aria-label="WhatsApp">
-            <FaWhatsapp size={13} />
+          <a href="/contactus" className="hover:text-amber-400 transition-colors" aria-label="Contact DiaGemLab">
+            <FaEnvelope size={13} />
           </a>
           <a href="https://line.me" target="_blank" rel="noreferrer" className="hover:text-amber-400 transition-colors" aria-label="Line">
             <FaLine size={13} />

@@ -2,7 +2,7 @@
 
 import React, { useState } from "react";
 import Link from "next/link";
-import { FaFacebookF, FaInstagram, FaWhatsapp, FaLine } from "react-icons/fa";
+import { FaFacebookF, FaInstagram, FaEnvelope, FaLine } from "react-icons/fa";
 import { FiChevronDown, FiArrowRight } from "react-icons/fi";
 
 const footerLinks = {
@@ -113,7 +113,7 @@ export default function Footer() {
             {[
               { href: "https://facebook.com", icon: <FaFacebookF size={13} />, label: "Facebook" },
               { href: "https://instagram.com", icon: <FaInstagram size={14} />, label: "Instagram" },
-              { href: "https://wa.me/6512345678", icon: <FaWhatsapp size={14} />, label: "WhatsApp" },
+              { href: "/contactus", icon: <FaEnvelope size={14} />, label: "Contact DiaGemLab" },
               { href: "https://line.me", icon: <FaLine size={14} />, label: "Line" },
             ].map(({ href, icon, label }) => (
               <a key={label} href={href} target="_blank" rel="noreferrer"

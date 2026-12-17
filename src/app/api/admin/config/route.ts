@@ -29,12 +29,12 @@ export async function GET() {
     if (!config) {
       // Seed default configuration if none exists
       config = await SiteConfig.create({
-        contactEmail: "contact@diagemlab.com",
-        phone: "+65 1234 5678",
-        address: "10 Bayfront Ave, Marina Bay Sands, Singapore 018956",
+        contactEmail: "contact@diagemlab.invalid",
+        phone: "12345678",
+        address: "Online inquiries",
         instagramUrl: "https://instagram.com/diagemlab",
         facebookUrl: "https://facebook.com/diagemlab",
-        whatsappNumber: "+65 1234 5678",
+        whatsappNumber: "12345678",
       });
     }
 
